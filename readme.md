@@ -1,1 +1,3 @@
-Egg Emperor is a more refined attempt and using a arduino with unity, having multiple types of inputs such as vocal and pressure inputs to help mimic Dr Ivo Robotniks vehicle, allowing the player to be immeresed in the gameplay.
+Egg Emperor is a more refined attempt at integrating Arduino with Unity, using multiple forms of input, including vocal and pressure-based controls, to create a more immersive gameplay experience. The aim is to replicate elements of Dr. Ivo Robotnik’s vehicle, allowing the player to interact with the game through a range of physical inputs.
+
+The main objective of the game is to utilise all of the weapons at the player’s disposal to defeat three different capsule types. Each capsule presents a unique challenge: the Blue Capsule is the fastest and focuses on speed, the Yellow Capsule attacks from a distance, and the Red Capsule is slow but has powerful explosive capabilities.
